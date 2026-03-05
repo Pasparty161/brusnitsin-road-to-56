@@ -1,0 +1,176 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(145deg, #f9e3e3 0%, #ffe6f0 100%);
+    color: #4a2c2c;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Шапка сайта */
+header {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(5px);
+    border-radius: 60px 60px 20px 20px;
+    padding: 20px 30px;
+    margin: 20px 0;
+    box-shadow: 0 8px 20px rgba(232, 120, 160, 0.2);
+    border: 2px solid #ffc1cc;
+    width: 90%;
+    max-width: 700px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #c43e6e;
+    text-shadow: 2px 2px 0 #ffb6c1;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.3rem;
+    background: #fff0f3;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 40px;
+    color: #a13e5c;
+    margin: 10px 0 0;
+    box-shadow: inset 0 2px 5px #ffd9e2;
+}
+
+/* Секция с картинкой (галерея) */
+.gallery {
+    margin: 30px 0;
+    width: 90%;
+    max-width: 500px;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 50% 20% / 40% 60%;
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.4);
+    border: 5px solid white;
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.02) rotate(1deg);
+}
+
+/* Секция с карточками (поздравления) */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+    width: 100%;
+    max-width: 800px;
+}
+
+.card {
+    background: white;
+    border-radius: 30px 10px 30px 10px;
+    padding: 25px 20px;
+    box-shadow: 0 10px 0 #ff9eb5, 0 15px 25px rgba(0,0,0,0.1);
+    border: 2px solid #ffb3c6;
+    flex: 1 1 200px;
+    max-width: 250px;
+    transition: all 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 0 #ff7a9e, 0 20px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    font-size: 1.8rem;
+    margin: 0 0 10px;
+    color: #bd2a5e;
+}
+
+.card p {
+    font-size: 1.2rem;
+    background: #fee1e7;
+    padding: 15px 10px;
+    border-radius: 50px;
+    margin: 0;
+    color: #811f41;
+}
+
+/* ===== ИСПРАВЛЕННАЯ КНОПКА ===== */
+.surprise-btn {  /* Было surprisse-btn, стало surprise-btn */
+    background: #ff8aae;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 18px 40px;
+    margin: 30px 0 20px;
+    border-radius: 50px;
+    box-shadow: 0 8px 0 #b33b5c, 0 10px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.1s linear;
+    border: 3px solid #ffeef2;
+    letter-spacing: 2px;
+}
+
+.surprise-btn:hover {
+    background: #ff709b;
+    transform: translateY(3px);
+    box-shadow: 0 5px 0 #b33b5c, 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.surprise-btn:active {
+    transform: translateY(8px);
+    box-shadow: 0 0 0 #b33b5c, 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Блок с сюрпризом (скрыт по умолчанию) */
+.surprise {
+    background: #fff0d4;
+    font-size: 2.2rem;
+    padding: 30px;
+    border-radius: 80px 20px 80px 20px;
+    margin: 30px auto;
+    max-width: 500px;
+    border: 4px dashed #ff80a5;
+    color: #ad1457;
+    box-shadow: 0 0 30px #ffc0cb;
+    display: none;
+    line-height: 1.5;
+}
+
+/* Класс для показа сюрприза */
+.surprise.show {
+    display: block;
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0); opacity: 0; }
+    80% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Адаптация для мобильных */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .card h3 {
+        font-size: 1.5rem;
+    }
+    .surprise-btn {
+        font-size: 1.5rem;
+        padding: 15px 25px;
+    }
+}

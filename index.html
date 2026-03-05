@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="RU">
+<head>
+    <meta charset="UTF-8">
+    <title>С 8 марта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>С восьмым марта</h1>
+        <p>Спасибо за поддержку</p>
+    </header>
+
+    <section class="gallery">
+        <img src="flowers rt56.webp">
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>💐 мама 💐</h3>
+            <p>🌹 ты всегда рядом 🌼</p>
+        </div>
+        <div class="card">
+            <h3>🌹 бабушка 🌹</h3>
+            <p>🌹 ты лучшая бабушка 🌹</p>
+        </div>
+    </section>
+
+    <button class="surprise-btn">Открыть подарок</button>  <!-- Исправил опечатку в классе -->
+
+    <div class="surprise">  <!-- Исправил ошибку: было <div> class surprise, стало class="surprise" -->
+        🌸 Ты самая лучшая! 💐
+    </div>
+
+    <script>
+        // Находим кнопку и блок с сюрпризом
+        const button = document.querySelector('.surprise-btn');
+        const surpriseBlock = document.querySelector('.surprise');
+
+        // Добавляем обработчик клика на кнопку
+        button.addEventListener('click', function() {
+            surpriseBlock.classList.add('show'); // Показываем сюрприз
+        });
+    </script>
+</body>
+</html>
